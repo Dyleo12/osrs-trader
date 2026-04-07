@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|c:\\users\\dylan\\downloads\\osrs-trader\\backend\\osrstrader.api\\services\\itemregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|solutionrelative:services\\itemregistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|c:\\users\\dylan\\downloads\\osrs-trader\\backend\\osrstrader.api\\endpoints\\tradingendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|solutionrelative:endpoints\\tradingendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|c:\\users\\dylan\\downloads\\osrs-trader\\backend\\osrstrader.api\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29605573-EB89-4666-E1F8-FE835E0EDD4B}|OsrsTrader.Api.csproj|solutionrelative:models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemRegistry.cs",
+              "DocumentMoniker": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Services\\ItemRegistry.cs",
+              "RelativeDocumentMoniker": "Services\\ItemRegistry.cs",
+              "ToolTip": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Services\\ItemRegistry.cs",
+              "RelativeToolTip": "Services\\ItemRegistry.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAlwFQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:28:41.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "Models\\Models.cs",
+              "ToolTip": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Models\\Models.cs",
+              "RelativeToolTip": "Models\\Models.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:21:07.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TradingEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Endpoints\\TradingEndpoints.cs",
+              "RelativeDocumentMoniker": "Endpoints\\TradingEndpoints.cs",
+              "ToolTip": "C:\\Users\\dylan\\Downloads\\osrs-trader\\backend\\OsrsTrader.Api\\Endpoints\\TradingEndpoints.cs",
+              "RelativeToolTip": "Endpoints\\TradingEndpoints.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAlwC4BAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T13:11:38.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.AuthEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapAuthEndpoints\u003Eb__0_1",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.AuthEndpoints\u002BLoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.AuthEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapAuthEndpoints\u003Eb__0_0",
+    "RelativePath": "api/auth/register",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.AuthEndpoints\u002BRegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PriceEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPriceEndpoints\u003Eb__0_3",
+    "RelativePath": "api/items",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PortfolioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPortfolioEndpoints\u003Eb__0_0",
+    "RelativePath": "api/portfolio/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PortfolioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPortfolioEndpoints\u003Eb__0_1",
+    "RelativePath": "api/portfolio/create",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.PortfolioEndpoints\u002BCreatePortfolioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PortfolioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPortfolioEndpoints\u003Eb__0_3",
+    "RelativePath": "api/portfolio/history",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PortfolioEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPortfolioEndpoints\u003Eb__0_2",
+    "RelativePath": "api/portfolio/reset",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PriceEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPriceEndpoints\u003Eb__0_0",
+    "RelativePath": "api/prices",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PriceEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPriceEndpoints\u003Eb__0_2",
+    "RelativePath": "api/prices/{itemId}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.PriceEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapPriceEndpoints\u003Eb__0_1",
+    "RelativePath": "api/prices/{itemId}/history",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_0",
+    "RelativePath": "api/trade/buy",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BSpotTradeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_7",
+    "RelativePath": "api/trade/history",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_4",
+    "RelativePath": "api/trade/option/buy",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BBuyOptionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_8",
+    "RelativePath": "api/trade/option/quote",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "itemId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "strikePrice",
+        "Type": "System.Int64",
+        "IsRequired": true
+      },
+      {
+        "Name": "expiryHours",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "optionType",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_5",
+    "RelativePath": "api/trade/order",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BPlaceOrderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_6",
+    "RelativePath": "api/trade/order/{orderId}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_1",
+    "RelativePath": "api/trade/sell",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BSpotTradeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_3",
+    "RelativePath": "api/trade/short/close",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BCloseShortRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CMapTradingEndpoints\u003Eb__0_2",
+    "RelativePath": "api/trade/short/open",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "OsrsTrader.Api.Endpoints.TradingEndpoints\u002BSpotTradeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
